@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Alumni Registration Form</title>
+    <link rel="stylesheet" href="css/myWebstylesheet.css">
+    <link rel="icon" href="pics/cover.jpg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=`, initial-scale=1.0">
+    <title>Form</title>
+
+    <style>
+     main{
+    margin-left: 0.25vw;
+    margin-right: auto0.25vw;
+    width: 100vw;
+    height: auto;
+    min-height: 65vh;
+    border: 2px groove #47868b;
+    background-color: lightcyan;
+    text-align: center;
+    font-weight: bold;
+    padding-top: 5px;
+    float: left;
+     }
+     nav{
+         margin: top  ;
+    margin-left: 0.5vw;
+    margin-right: 0.5vw;
+    margin-bottom: 0.10vw;
+    width: 100vw;
+    height: auto;
+    min-height: 1vh;
+    border: 2px dotted blue;
+    background-color: lightpink;
+    text-align: center;
+    font-size: medium;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-radius: 0 0 5px 5px;
+    color: honeydew;
+     }
+    </style>
+</head>
+
+<body>
+    <h1><header>Forces Senior High School Alumni Registration Form</header></h1>
+     <nav> <a href="list.html"><li>Meals</li></a>
+<a href="tables.html"><li>Results</li></a>
+<a href="layout.html"><li>Layout</li></a>
+<a href="tables2.html"><li>Personal timetable</li></a>
+<a href="index.html"><li>Autobiography</li></a>
+</nav>
+    <main>
+    <form action="" method="post" align="center">
+        <label for="">First Name:</label>
+        <input type="text" name="firstname" id="firstname" required placeholder="Enter your first name(eg;Hanson) ">
+        <br>
+        <label for="">Surname:</label>
+        <input type="text" name="sname" id="sname" required placeholder="Enter your Surname here">
+        <br>
+        <label for="">Othernames:</label>
+        <input type="text" name="other names" id="onames" required placeholder="Enter your other names here">
+        <br>
+        <fieldset>
+            <legend>Select your gender</legend>
+            <input type="radio" name="gender" id="mgender" required value="Male">
+            <label for="gender">Male</label>
+            <input type="radio" name="gender" id="fgender" value="Female" required>
+            <label for="gender">Female</label>
+        </fieldset>
+        <br>
+        <label for="">Number:</label>
+        <input type="tel" name="number" id="phonenumber" required pattern="[0-9]{3}[0-9]{7}" placeholder="xxx-xxxxxxx">
+        <br>
+        <label for="dateofbirth">Date of Birth:</label>
+        <input type="date" name="dateofbirth" id="dateofbirth" required placeholder="Enter your date of Birth"
+            max="2025-12-01" class="special-text important">
+        <br>
+        <label for="email">Email Address:</label>
+        <input type="email" name="email" id="email" required class="special-text" placeholder="Enter your email Address">
+        <br>
+        <label for="basicschool">Junior High School attended:</label>
+        <input type="text" name="basicschool" id="basicschool" required placeholder="Enter name of Junior High School attended">
+        <br>
+        <label for="basicschoollocation">Junior High School Address:</label>
+        <input type="text" name="basicschoollocation" id="basicschoollocation" class="special-text" placeholder="Enter the address of your Junior High School ">
+        <br>
+        <label for="seniorhighschool">Senior High School Attended:</label>
+        <input type="text" name="seniorhighschool" id="seniorhighschool" required class="special-text important" placeholder="Enter name of Senior High School attended">
+        <br>
+        <label for="shsaddress">Senior High School Address</label>
+        <input type="text" name="shsaddress" id="shsaddress" required class="special-text important" placeholder="Enter address of your Senior High School attended">
+        <br>
+        <label for="admission">Date of Admission</label>
+        <input type="date" id="admission" name="admission" class="sp-txt imp" required max="2022-03-o1"
+            placeholder="Enter your Admissiond date"><br>
+        <label for="completion">Date of Completion</label>
+        <input type="date" name="completion" id="completion" class="sp-txt imp" required
+            placeholder="Enter your Date of Completion"><br>
+        <fieldset>
+            <legend>Index number</legend>
+            <input type="radio" name="id" id="index number"><label for="id">Forgotten</label>
+            <br>
+            <label for="id">Index number</label>
+            <input type="number" name="idn" id="idn" max="11" class="special-text" placeholder="Enter your index number">
+        </fieldset>
+        <br>
+        <label for="course">Programme Studied</label>
+        <select name="course" id="course" required>
+            <option value="Visual Arts">Visual Arts</option>
+            <option value="General Arts">General Arts</option>
+            <option value="General Science">General Science</option>
+            <option value="Technical">Technical</option>
+            <option value="Home Ecom">Home Economics</option>
+        </select>
+        <br>
+        <label for="housename">Select your House:</label>
+        <select name="housename" id="housename" required>
+            <option value="EL-WAK">EL-WAK</option>
+            <option value="KALADAN">KALADAN</option>
+            <option value="JUBA">JUBA</option>
+            <option value="MAYONNE">MAYONNE</option>
+        </select>
+        <br>
+        <label for="nickname">Nickname</label>
+        <input type="text" name="nickname" id="nickname" class="special-text" placeholder="Enter your nickname(eg;Azamato)">
+        <br>
+        <label for="class">Class:</label>
+        <input type="text" name="class" id="class" placeholder="Type the class in which you were in.(eg.1 Science A)">
+        <brg>
+        <label for="prefectship">Position held in school:</label>
+        <input type="text" name="prefectship" id="prefectship" placeholder="Enter your position held in school">
+        <br>
+        <label for="caddress">Current Address:</label>
+        <input type="text" name="caddress" id="caddress" placeholder="Enter your current address">
+        <br>mk.ll'/
+        <label for="coccupation">Current Occupation:</label>
+        <select name="coccupation" id="coccupation" placeholder="Choose your current occupaation">
+            <option value="Student">Student</option>
+            <option value="Others">Others</option>
+        </select>
+        <br>
+        <label for="regrets">Your regrets:</label>
+        <input type="text" name="regrets" id="regrets" placeholder="Type in your regrets back in school">
+        <br>
+        <label for="advice">Advice to give:</label>
+        <input type="text" name="advice" id="advice" required class="special-text imp" placeholder="Type any advice you want to give to upcoming alumnis"><br>
+
+        <button type="submit">Register</button>
+        <input type="reset" name="clearForm" id="clearForm" value="CLEAR FORM" >
+
+
+
+
+
+
+
+
+    </form>
+    </main>
+   
+<footer>Hanson Christabel Adjorkor 10322591 Level 200 IT 14 &reg;, &trade;
+</body>
+
+</html>
